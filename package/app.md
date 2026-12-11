@@ -2,7 +2,7 @@
 app: designer-studio
 title: Designer Studio
 version: '0.1.8'
-summary: Create images from a brief, track live generation progress, compare lineage, and refine selected images in chat.
+summary: Create images from a brief, track live generation progress, compare versions, and refine selected images in chat.
 needs:
   connections: []
   requires:
@@ -25,30 +25,41 @@ listing:
     - image
   publisher:
     name: Cadence
-  about: Designer Studio creates one image per creative brief through the bound image capability. Before any paid run, the host shows the model and price and asks you to approve it. Results appear in the Design Library with live generation progress, previews, original download, and parent/result comparison. Selecting an image lets owners attach it to workspace chat to request a reference edit. Video is not supported.
+  about: Designer Studio creates one image per creative brief using your connected image provider. Before any paid generation, Cadence shows the model and price for your approval. Results appear in the Design Library with live generation progress, previews, original downloads, and source-to-result version comparisons. Selecting an image lets workspace owners attach it to chat for reference edits. Video is not supported.
   can:
-    - Create one image from one brief when the image capability is bound
-    - Track live generation progress and browse drafts or published assets
-    - Preview, download originals, compare lineage, and attach images to chat
+    - Create one image from a creative brief using your connected image provider
+    - Track live generation progress and browse drafts or published library assets
+    - Preview, download originals, compare versions, and attach images to chat
   screenshots: []
   setup:
     - slot: image
       label: Image generation
-      help: Makes one image per run through the bound provider.
+      help: Makes one image per run using your connected provider.
   access_notes:
-    image: Makes one image per run; the worker cannot change model, count or destination.
+    image: Makes one image per run using only the model, count, and destination you approved.
   i18n:
+    zh-HK:
+      title: 設計工作室
+      tagline: 根據創意簡報生成圖像。
+      summary: 根據創意簡報建立圖像，追蹤即時生成進度、比對原圖與成品版本，並在對話中精修所選圖像。
+      about: 設計工作室透過已連接的圖像服務，為每份創意簡報生成一張圖像。在任何付費生成前，Cadence 都會先顯示模型與費用並請您核准。成品會顯示即時生成進度並儲存於設計圖庫，支援預覽、原圖下載及原圖與成品版本比對。選取圖庫圖像即可將其附加到對話進行參考編輯；工作區成員亦可檢視與下載已發佈至圖庫的項目。暫不支援影片。
+      can:
+        - 連接圖像服務後，根據一份創意簡報生成一張圖像
+        - 即時追蹤生成進度，在設計圖庫瀏覽草稿與已發佈項目
+        - 預覽與下載原圖、比對版本變化，並將所選圖像附加至對話
+      access_notes:
+        image: 每次執行僅生成一張圖像，並嚴格按您核准的模型、數量及儲存位置運作。
     zh-TW:
       title: 設計工作室
       tagline: 依創意簡報建立圖像。
-      summary: 依創意簡報建立圖像，追蹤即時生成進度、比對修訂譜系，並在對話中精修所選圖像。
-      about: 設計工作室透過已綁定的圖像功能，每份創意簡報建立一張圖像。任何付費執行前，主機都會先顯示模型與價格並請求核准。結果會顯示即時進度並以草稿形式保留在設計圖庫，提供預覽、原始檔下載與來源比對。選取圖庫圖像即可將其附加到對話進行參考編輯；工作區成員可檢視與下載已發佈至工作區圖庫的項目。不支援影片。
+      summary: 依創意簡報建立圖像，追蹤即時生成進度、比對原圖與成品版本，並在對話中精修所選圖像。
+      about: 設計工作室透過已連接的圖像服務，為每份創意簡報建立一張圖像。任何付費生成前，Cadence 都會先顯示模型與費用並請您核准。成品會顯示即時進度並儲存於設計圖庫，提供預覽、原始檔下載與來源版本比對。選取圖庫圖像即可將其附加到對話進行參考編輯；工作區成員可檢視與下載已發布至圖庫的項目。不支援影片。
       can:
-        - 綁定圖像功能後，依一份簡報建立一張圖像
-        - 即時追蹤生成進度，在設計圖庫瀏覽草稿與已發佈資產
-        - 預覽與下載原始檔、比對譜系，並將所選圖像附加至對話
+        - 連接圖像服務後，依一份創意簡報建立一張圖像
+        - 即時追蹤生成進度，在設計圖庫瀏覽草稿與已發布項目
+        - 預覽與下載原始檔、比對版本變化，並將所選圖像附加至對話
       access_notes:
-        image: 每次執行產生一張圖像；執行代理無法變更模型、數量或目的地。
+        image: 每次執行僅建立一張圖像，並嚴格依您核准的模型、數量與儲存位置運作。
 ---
 
 # Designer Studio
